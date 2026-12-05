@@ -6,7 +6,7 @@
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/Senuth2004">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=00FF9C&center=true&vCenter=true&width=640&height=48&lines=%3E+IT+undergrad+%40+University+of+Moratuwa;%3E+Cybersecurity+%7C+CTFs+%7C+secure+by+design;%3E+Linux+%7C+kernel+drivers+%7C+DKMS;%3E+Now+shipping%3A+Tunegrab+v0.4.0+%2B+a+webcam+driver+fix" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=00FF9C&center=true&vCenter=true&width=640&height=48&lines=%3E+IT+undergrad+%40+University+of+Moratuwa;%3E+Cybersecurity+%7C+CTFs+%7C+secure+by+design;%3E+Linux+%7C+kernel+drivers+%7C+DKMS;%3E+Now+shipping%3A+Tunegrab+v0.4.0+%2B+CubePilot+(Rubik%27s+Cube+solver)" alt="Typing intro" />
   </a>
 </p>
 
@@ -56,6 +56,20 @@
       <img src="https://img.shields.io/badge/C-Linux%20kernel-00ff9c?style=flat-square&labelColor=0d1117" alt="C, Linux kernel" />
       <img src="https://img.shields.io/badge/DKMS-auto%20rebuild-00ff9c?style=flat-square&labelColor=0d1117" alt="DKMS" />
       <img src="https://img.shields.io/github/stars/Senuth2004/hik-uvc-webcam-fix?style=flat-square&color=00ff9c&labelColor=0d1117" alt="Stars" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3" valign="top">
+      <h4><a href="https://github.com/Senuth2004/CubePilot">🧊 CubePilot: Rubik's Cube solver</a></h4>
+      A local web app that solves a real 3×3 Rubik's Cube. Scan the six faces with a laptop webcam (guided steps,
+      auto capture, colour calibration with CIEDE2000) or enter them by hand. It checks the cube can physically exist,
+      solves it with Kociemba's two-phase algorithm, and walks you through every turn on an animated 3D cube.
+      Runs fully offline with one command on Windows, macOS and Linux.
+      <br /><br />
+      <img src="https://img.shields.io/badge/React-TypeScript-00ff9c?style=flat-square&labelColor=0d1117" alt="React, TypeScript" />
+      <img src="https://img.shields.io/badge/FastAPI-OpenCV-00ff9c?style=flat-square&labelColor=0d1117" alt="FastAPI, OpenCV" />
+      <img src="https://img.shields.io/badge/three.js-3D-00ff9c?style=flat-square&labelColor=0d1117" alt="three.js" />
+      <img src="https://img.shields.io/github/stars/Senuth2004/CubePilot?style=flat-square&color=00ff9c&labelColor=0d1117" alt="Stars" />
     </td>
   </tr>
   <tr>
