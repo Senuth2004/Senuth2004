@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:dintharu2023@gmail.com"><img src="https://img.shields.io/badge/Email-dintharu2023%40gmail.com-00ff9c?style=for-the-badge&logo=gmail&logoColor=00ff9c&labelColor=0b2214" alt="Email" /></a>
+  <a href="mailto:dintharu2023@gmail.com"><img src="https://img.shields.io/badge/Email-dintharu2023%40gmail.com-1a7f37?style=for-the-badge&logo=gmail&logoColor=00ff9c&labelColor=0b2214" alt="Email" /></a>
 </p>
 
 ---
@@ -53,9 +53,9 @@
       <code>uvcvideo</code> driver with that fix and tested it (1080p at 30 fps). Then I packaged it with DKMS so
       it installs on Ubuntu/Kubuntu, Fedora and Arch and rebuilds itself after every kernel update.
       <br /><br />
-      <img src="https://img.shields.io/badge/C-Linux%20kernel-00ff9c?style=flat-square&labelColor=0d1117" alt="C, Linux kernel" />
-      <img src="https://img.shields.io/badge/DKMS-auto%20rebuild-00ff9c?style=flat-square&labelColor=0d1117" alt="DKMS" />
-      <img src="https://img.shields.io/github/stars/Senuth2004/hik-uvc-webcam-fix?style=flat-square&color=00ff9c&labelColor=0d1117" alt="Stars" />
+      <img src="https://img.shields.io/badge/C-Linux%20kernel-1a7f37?style=flat-square&labelColor=0d1117" alt="C, Linux kernel" />
+      <img src="https://img.shields.io/badge/DKMS-auto%20rebuild-1a7f37?style=flat-square&labelColor=0d1117" alt="DKMS" />
+      <img src="https://img.shields.io/github/stars/Senuth2004/hik-uvc-webcam-fix?style=flat-square&color=1a7f37&labelColor=0d1117" alt="Stars" />
     </td>
   </tr>
   <tr>
@@ -66,10 +66,10 @@
       solves it with Kociemba's two-phase algorithm, and walks you through every turn on an animated 3D cube.
       Runs fully offline with one command on Windows, macOS and Linux.
       <br /><br />
-      <img src="https://img.shields.io/badge/React-TypeScript-00ff9c?style=flat-square&labelColor=0d1117" alt="React, TypeScript" />
-      <img src="https://img.shields.io/badge/FastAPI-OpenCV-00ff9c?style=flat-square&labelColor=0d1117" alt="FastAPI, OpenCV" />
-      <img src="https://img.shields.io/badge/three.js-3D-00ff9c?style=flat-square&labelColor=0d1117" alt="three.js" />
-      <img src="https://img.shields.io/github/stars/Senuth2004/CubePilot?style=flat-square&color=00ff9c&labelColor=0d1117" alt="Stars" />
+      <img src="https://img.shields.io/badge/React-TypeScript-1a7f37?style=flat-square&labelColor=0d1117" alt="React, TypeScript" />
+      <img src="https://img.shields.io/badge/FastAPI-OpenCV-1a7f37?style=flat-square&labelColor=0d1117" alt="FastAPI, OpenCV" />
+      <img src="https://img.shields.io/badge/three.js-3D-1a7f37?style=flat-square&labelColor=0d1117" alt="three.js" />
+      <img src="https://img.shields.io/github/stars/Senuth2004/CubePilot?style=flat-square&color=1a7f37&labelColor=0d1117" alt="Stars" />
     </td>
   </tr>
   <tr>
@@ -78,7 +78,7 @@
       Cross-platform desktop app (Python · Qt · yt-dlp) for audio and video from YouTube, Facebook and
       Instagram, with cover art, a download archive, YouTube-Mix music suggestions and a safe in-app updater.
       <br /><br />
-      <a href="https://github.com/Senuth2004/tunegrab/releases/latest"><img src="https://img.shields.io/github/v/release/Senuth2004/tunegrab?style=flat-square&color=00ff9c&labelColor=0d1117&label=release" alt="Latest release" /></a>
+      <a href="https://github.com/Senuth2004/tunegrab/releases/latest"><img src="https://img.shields.io/github/v/release/Senuth2004/tunegrab?style=flat-square&color=1a7f37&labelColor=0d1117&label=release" alt="Latest release" /></a>
     </td>
     <td width="33%" valign="top">
       <h4><a href="https://github.com/Senuth2004/portfolio">🛡️ Portfolio</a></h4>
@@ -89,7 +89,7 @@
       <h4><a href="https://github.com/Senuth2004/PDF_Merger">📄 PDF Merger</a></h4>
       A simple desktop application for merging PDF files.
       <br /><br />
-      <img src="https://img.shields.io/github/stars/Senuth2004/PDF_Merger?style=flat-square&color=00ff9c&labelColor=0d1117" alt="Stars" />
+      <img src="https://img.shields.io/github/stars/Senuth2004/PDF_Merger?style=flat-square&color=1a7f37&labelColor=0d1117" alt="Stars" />
     </td>
   </tr>
 </table>
