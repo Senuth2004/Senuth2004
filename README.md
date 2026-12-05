@@ -6,7 +6,7 @@
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/Senuth2004">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=00FF9C&center=true&vCenter=true&width=640&height=48&lines=%3E+IT+undergrad+%40+University+of+Moratuwa;%3E+Cybersecurity+%7C+CTFs+%7C+secure+by+design;%3E+Now+shipping%3A+Tunegrab+v0.4.0" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=00FF9C&center=true&vCenter=true&width=640&height=48&lines=%3E+IT+undergrad+%40+University+of+Moratuwa;%3E+Cybersecurity+%7C+CTFs+%7C+secure+by+design;%3E+Linux+%7C+kernel+drivers+%7C+DKMS;%3E+Now+shipping%3A+Tunegrab+v0.4.0+%2B+a+webcam+driver+fix" alt="Typing intro" />
   </a>
 </p>
 
@@ -24,17 +24,19 @@
   name      : Senuth Dintharu
   studying  : Faculty of Information Technology, University of Moratuwa
   focus     : cybersecurity · CTFs · secure software engineering
-  exploring : software engineering with AI agents
+  exploring : software engineering with AI agents · Linux kernel drivers
+  recently  : got a broken USB webcam working on Linux by patching the
+              uvcvideo kernel driver, then packaged the fix with DKMS
   motto     : "trust, but verify — then write a test for it"
 
 └─$ ls ./interests
-  web-security/   ctf/   linux/   automation/   ai-agents/
+  web-security/   ctf/   linux/   kernel-drivers/   automation/   ai-agents/
 ```
 
 ### `$ ls ./stack`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,spring,maven,ts,nextjs,tailwind,html&theme=dark" alt="Languages and frameworks" />
+  <img src="https://skillicons.dev/icons?i=c,py,java,spring,maven,ts,nextjs,tailwind,html&theme=dark" alt="Languages and frameworks" />
   <br />
   <img src="https://skillicons.dev/icons?i=linux,fedora,bash,docker,git,github,githubactions,vscode&theme=dark" alt="Tools" />
 </p>
@@ -42,6 +44,20 @@
 ### `$ ls ./projects --featured`
 
 <table>
+  <tr>
+    <td colspan="3" valign="top">
+      <h4><a href="https://github.com/Senuth2004/hik-uvc-webcam-fix">📷 HIK 1080P webcam fix for Linux</a></h4>
+      The HIK 1080P USB camera (<code>2bdf:0280</code>) freezes on Linux machines with USB 3 ports, because it
+      can't handle back-to-back USB control requests. I traced the kernel errors to a fix proposed on the
+      Linux kernel mailing list by Kuangyi Chiang, which isn't merged yet. I rebuilt Fedora's
+      <code>uvcvideo</code> driver with that fix and tested it (1080p at 30 fps). Then I packaged it with DKMS so
+      it installs on Ubuntu/Kubuntu, Fedora and Arch and rebuilds itself after every kernel update.
+      <br /><br />
+      <img src="https://img.shields.io/badge/C-Linux%20kernel-00ff9c?style=flat-square&labelColor=0d1117" alt="C, Linux kernel" />
+      <img src="https://img.shields.io/badge/DKMS-auto%20rebuild-00ff9c?style=flat-square&labelColor=0d1117" alt="DKMS" />
+      <img src="https://img.shields.io/github/stars/Senuth2004/hik-uvc-webcam-fix?style=flat-square&color=00ff9c&labelColor=0d1117" alt="Stars" />
+    </td>
+  </tr>
   <tr>
     <td width="33%" valign="top">
       <h4><a href="https://github.com/Senuth2004/tunegrab">🎧 Tunegrab</a></h4>
